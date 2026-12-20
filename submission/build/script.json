@@ -1,0 +1,102 @@
+[
+ {
+  "scene": "intro",
+  "pre": 0.8,
+  "lines": [
+   [
+    "Pay in four makes a price look four times smaller.",
+    0.45
+   ],
+   [
+    "Stacked puts every plan on one calendar with your paychecks and bills. This student is made up.",
+    0.45
+   ]
+  ]
+ },
+ {
+  "scene": "chart",
+  "pre": 0.2,
+  "lines": [
+   [
+    "Three plans, each one modest. Together they take the balance below zero on February 12.",
+    0.45
+   ],
+   [
+    "The red areas are days in the negative. In this model, fees add up to 105 dollars.",
+    0.45
+   ]
+  ]
+ },
+ {
+  "scene": "plans",
+  "pre": 0.2,
+  "lines": [
+   [
+    "Each plan lists its four dates. You can change the price or the day you bought it.",
+    0.45
+   ]
+  ]
+ },
+ {
+  "scene": "off",
+  "pre": 0.2,
+  "lines": [
+   [
+    "Switch off the winter coat and run it again. The same money now tells a different story.",
+    0.45
+   ]
+  ]
+ },
+ {
+  "scene": "more",
+  "pre": 0.2,
+  "lines": [
+   [
+    "Before buying one more thing, type its price. Stacked checks every start date for the next four weeks.",
+    0.45
+   ]
+  ]
+ },
+ {
+  "scene": "order",
+  "pre": 0.2,
+  "lines": [
+   [
+    "The inputs are yours: balance, paycheck, spending, bills, and your own bank's overdraft fee.",
+    0.45
+   ],
+   [
+    "You can also choose whether a paycheck posts before or after that day's payments.",
+    0.45
+   ]
+  ]
+ },
+ {
+  "scene": "register",
+  "pre": 0.2,
+  "lines": [
+   [
+    "The register shows every entry, so you can check the arithmetic yourself.",
+    0.45
+   ],
+   [
+    "Money is counted in whole cents, so the four parts always add up to the price.",
+    0.45
+   ]
+  ]
+ },
+ {
+  "scene": "end",
+  "pre": 0.2,
+  "lines": [
+   [
+    "It runs entirely in your browser. It's an educational model, not financial advice.",
+    0.45
+   ],
+   [
+    "Made by Aayush Shah with the assistance of Claude Code.",
+    0.45
+   ]
+  ]
+ }
+]
